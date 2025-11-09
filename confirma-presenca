@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Confirmação de Presença – Confraternização Dra. Thais</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #fffdf8;
+      color: #333;
+      text-align: center;
+      padding: 40px;
+    }
+    h1 {
+      color: #d4af37;
+      font-size: 28px;
+      margin-bottom: 10px;
+    }
+    p {
+      font-size: 16px;
+      color: #555;
+    }
+    form {
+      max-width: 400px;
+      margin: 30px auto;
+      background: white;
+      border-radius: 16px;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.1);
+      padding: 30px;
+    }
+    label {
+      display: block;
+      text-align: left;
+      margin-top: 10px;
+      font-weight: 600;
+    }
+    input, select {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      margin-top: 5px;
+    }
+    button {
+      margin-top: 20px;
+      padding: 12px 20px;
+      background: #d4af37;
+      border: none;
+      color: white;
+      font-size: 16px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    button:hover {
+      background: #c19e32;
+    }
+  </style>
+</head>
+<body>
+  <h1>Confirmação de Presença</h1>
+  <p>Preencha os campos abaixo para confirmar sua presença na confraternização da Dra. Thais Almeida.</p>
+
+  <form action="https://formspree.io/f/mwkgrzja" method="POST">
+    <label>Nome completo:</label>
+    <input type="text" name="nome" required>
+
+    <label>Comparecerá?</label>
+    <select name="presenca" required>
+      <option value="">Selecione...</option>
+      <option value="Sim">Sim</option>
+      <option value="Não">Não</option>
+    </select>
+
+    <label>Levará cônjuge?</label>
+    <select name="conjuge" required>
+      <option value="">Selecione...</option>
+      <option value="Sim">Sim</option>
+      <option value="Não">Não</option>
+    </select>
+
+    <label>Levará filhos?</label>
+    <select name="filhos" required>
+      <option value="">Selecione...</option>
+      <option value="Sim">Sim</option>
+      <option value="Não">Não</option>
+    </select>
+
+    <label>Total de pessoas (incluindo você):</label>
+    <input type="number" name="total" min="1" required>
+
+    <button type="submit">Confirmar Presença</button>
+  </form>
+</body>
+</html>
